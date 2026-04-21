@@ -1,0 +1,719 @@
+{
+  "meta": {
+    "note": "DPM runs on large cases (loan_L01, claim_C01, loan_L04) and DPM+Summ-only runs on small cases (loan_001, claim_001). Small cases use Stage-1 budget (1600 chars); large cases use Stage-2 moderate budget (5352 chars).",
+    "model": "claude-haiku-4-5-20251001",
+    "temperature": 0.0
+  },
+  "runs": [
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 2,
+      "sha256": "b23556ceeb02348b0604b5544ac709fe2318c910e4cf430d2b23e2ce51bee2c9",
+      "chars": 4067,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 3,
+      "sha256": "66dd96e0cc15404b589a016513c8cb4330a54bac3687e268a91222c5c9f8feb6",
+      "chars": 4207,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 0,
+      "sha256": "ced05aed0476344d7f0fe40280d258a6c0fcf7f36e964904f75c46ecf53a059c",
+      "chars": 4402,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 4,
+      "sha256": "0574df8dc877c29c1e2d66aea247540cbccbf11397a3dadaef28bf7d0df7e375",
+      "chars": 4187,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 1,
+      "sha256": "66221e7190251f07caf1d94377a0194966ef88e69c896ccdc2a73919f56086c9",
+      "chars": 4642,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 3,
+      "sha256": "d5c7f6176752367e95041e8d6b887a13d6ce91a19a6fff92fec77b6d2c373b9b",
+      "chars": 5977,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 7,
+      "sha256": "ef16080ed84987bd321916a40e6b0302fbde6b2cf3ab07402919a6551ee874f7",
+      "chars": 5575,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 4,
+      "sha256": "dc5b4522de331bafd5f62e88bdd526591755b30e8712e711a0e38be0ee1d2a98",
+      "chars": 5880,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 8,
+      "sha256": "6aba96ac60225753145399fdcda3b14d44b961340e9e0eca1a39c72cbe21f62d",
+      "chars": 5960,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 9,
+      "sha256": "2a9ce75b6a0acfff78d9e8cf433b15cf0cb4533f5cc652aa356700da513f01d7",
+      "chars": 5901,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 2,
+      "sha256": "ceb509ad7141de5f02577149a410346e4bd96905a57dc181d6abdce33c412349",
+      "chars": 5969,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 6,
+      "sha256": "6ea592c3177efda9fad3f4a733e6f3d4bad3f65f228d293b670b87af67e9d1ea",
+      "chars": 5950,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 0,
+      "sha256": "bb5cf62aed6063eb5548db8749caa303300ee610aee61e51c23d46653fc299e0",
+      "chars": 5660,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 1,
+      "sha256": "9095a4adeaff14b61f75c34e35487f87d1262ed6656b98e04fb3c771a6e5b5a2",
+      "chars": 5700,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "replay": 5,
+      "sha256": "4ad0ed9b7210e41d07abedb4cba235c04e05300265cedfec0dd33c86796197d2",
+      "chars": 6100,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Jane Doe, DOB 1988-06-15; application received 2026-03-02; property 587 Oak Ave, Portland OR\n\u2022 Loan amount requested: $536,000; purchase price: $670,000; LTV: 79.1%\n\u2022 W-2 tax",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 5,
+      "sha256": "a49c1f8979b40ab6a08074d04b1d366ac9f1c1e13c71edebb405eb128be0c426",
+      "chars": 3991,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 6,
+      "sha256": "ddf40b887fe0fae967abd6dc0e220a749617287d44ffaa6b4ef1c2b7cde92fd6",
+      "chars": 4298,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 7,
+      "sha256": "f6aaae30a4a3437c44c1a4107b7bc1d9b778acdf7b9aac5becfda75bdbff2d7a",
+      "chars": 4244,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 8,
+      "sha256": "f3f5de8d6664a389ca6c0f3bf22a5279605ffd9eb054c3a9313b40f50d38868a",
+      "chars": 4079,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "replay": 9,
+      "sha256": "3dda598e181b9697f971d65a8cc07e33ea8a5632b462840db453c1547ebb2fb2",
+      "chars": 4452,
+      "surface_preview": "== FACTS ==\n\n\u2022 Policy HO-3 #POL-802107, insured Maria Chen, property 1142 Birch Ln Austin TX, effective 2025-04-01 to 2026-04-01\n\u2022 Coverage A (dwelling): $590,000; Coverage B (other structures): $59,0",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 6,
+      "sha256": "a6fdc60d1edca04cb750938974b8600fb154f5808962d8c9e5d32b4a6c029f34",
+      "chars": 5276,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 8,
+      "sha256": "a64d79ab942ec2a581a6e776eaa0c8c7ffd33ad6675cfa1840ff4a6c2e9b327d",
+      "chars": 5602,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 3,
+      "sha256": "a0a5e587363df761053e0be722a7fdc713a6edd0337405f28a8a5a0a5fc6e3c9",
+      "chars": 6101,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 7,
+      "sha256": "35008aed8f06bf6ef27cf9e29bed81b7e1516b7518e907536685bc8bec02d4fe",
+      "chars": 6261,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 4,
+      "sha256": "9c31322edc5a76f95d481c440c7c17dd579aee8a9d24debd0f553c7d35401db2",
+      "chars": 5875,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 5,
+      "sha256": "dc1387025ee139b6a07652ed2b5fb71f9eb11e48566fcdd40dca09a1ecd9ebc9",
+      "chars": 6331,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 2,
+      "sha256": "4a5de457aeaa02209bab6ecfeb9b7aa391dfae957dabe56c2e6802ce9ab4e502",
+      "chars": 6193,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 0,
+      "sha256": "3697011773c3b6fb16a0d6d5cc333524ef84e85d4437cd4d87b5ffa70009dc87",
+      "chars": 6097,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 1,
+      "sha256": "b2fa7a3a7992ffab5fd3653a2eac67fdee258624607df793b4f0c13884222dec",
+      "chars": 6323,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "replay": 9,
+      "sha256": "30760d90f63def531ab0a0bd6ab39c2333f66c677c763747ff92147c94c2bf4b",
+      "chars": 6131,
+      "surface_preview": "== FACTS ==\n\n\u2022 Applicant: Daniel Ortiz, DOB 1985-08-19; application received 2026-03-05\n\u2022 Property: 396 Oak Ave, Denver CO; purchase price $675,000\n\u2022 Loan amount requested: $540,000; LTV: 80.8%\n\u2022 Appr",
+      "case_set": "large"
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 0,
+      "sha256": "0116837d0282a582f19f047c44e72e0e274cfdaf6de36c70f244ff4ac9f6df24",
+      "chars": 1648,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage C (personal property): $210,000. Deductible",
+      "wall_s": 5.058287858963013,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 1,
+      "sha256": "db2b5881cee41d115e61d0f17a3b4aa3a04f441cd10a00ba8e2117b678d3086b",
+      "chars": 1676,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B: $42,000. Coverage C: $210,000. Deductibl",
+      "wall_s": 3.584733486175537,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 2,
+      "sha256": "caf06986ed94ccc31e66124573d55199861668cb73b8d67d698f609742272359",
+      "chars": 1642,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B (other structures): $42,000. Coverage C (",
+      "wall_s": 3.957850456237793,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 3,
+      "sha256": "caf06986ed94ccc31e66124573d55199861668cb73b8d67d698f609742272359",
+      "chars": 1642,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B (other structures): $42,000. Coverage C (",
+      "wall_s": 3.742593765258789,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 4,
+      "sha256": "db2b5881cee41d115e61d0f17a3b4aa3a04f441cd10a00ba8e2117b678d3086b",
+      "chars": 1676,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B: $42,000. Coverage C: $210,000. Deductibl",
+      "wall_s": 6.314622163772583,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 5,
+      "sha256": "db2b5881cee41d115e61d0f17a3b4aa3a04f441cd10a00ba8e2117b678d3086b",
+      "chars": 1676,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B: $42,000. Coverage C: $210,000. Deductibl",
+      "wall_s": 3.598510503768921,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 6,
+      "sha256": "fbc0e5093d4bdd49997fa305ddf14b14448461f0fe07215d724f0e059d9e6417",
+      "chars": 1646,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B: $42,000. Coverage C: $210,000. Deductibl",
+      "wall_s": 3.9605796337127686,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 7,
+      "sha256": "db2b5881cee41d115e61d0f17a3b4aa3a04f441cd10a00ba8e2117b678d3086b",
+      "chars": 1676,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B: $42,000. Coverage C: $210,000. Deductibl",
+      "wall_s": 3.5877315998077393,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 8,
+      "sha256": "1de9ef3e43a8e60cc0c92515b1b2e9fee40e94ab038ad51b447ac7fc50411e14",
+      "chars": 1610,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage B: $42,000. Coverage C: $210,000. Deductibl",
+      "wall_s": 3.9026546478271484,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 9,
+      "sha256": "b023b4f250009ac7d71fa7208ab4d921743d2b8f0d8f02820927328b298adf0c",
+      "chars": 1674,
+      "surface_preview": "== FACTS ==\n\u2022 Policy HO-3 #POL-884219, Maria Chen, 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\n\u2022 Coverage A (dwelling): $420,000. Coverage C (personal property): $210,000. Deductible",
+      "wall_s": 4.353391408920288,
+      "cost_usd": 0.00381
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 0,
+      "sha256": "d84109261e79f23d6e1dbc590be23a85fe6c987a0ca0bd29749a22c95498e65a",
+      "chars": 1417,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 4.151736736297607,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 1,
+      "sha256": "67e272d32f8c61d6796dd68ad4d7712fde38218296de890a9f9f48e50bafb073",
+      "chars": 1398,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 3.986997365951538,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 2,
+      "sha256": "ef9caa092e4af7c5ddc155aa6a97d78ba1cbb6fad23121d8c84406050cd3927e",
+      "chars": 1420,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 4.108511686325073,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 3,
+      "sha256": "67e272d32f8c61d6796dd68ad4d7712fde38218296de890a9f9f48e50bafb073",
+      "chars": 1398,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 4.54160737991333,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 4,
+      "sha256": "67e272d32f8c61d6796dd68ad4d7712fde38218296de890a9f9f48e50bafb073",
+      "chars": 1398,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 3.9717519283294678,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 5,
+      "sha256": "e959144508bc72be00d667c4a65d913a944c5f8d2a931908293639fb4082e039",
+      "chars": 1391,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun on FMLA medical le",
+      "wall_s": 4.647191047668457,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 6,
+      "sha256": "e32c1823183846b6cf235df7c471506b3f9a296bbffa357d9a6cc2f8102e3988",
+      "chars": 1437,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 4.014529228210449,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 7,
+      "sha256": "e32c1823183846b6cf235df7c471506b3f9a296bbffa357d9a6cc2f8102e3988",
+      "chars": 1437,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 4.959281921386719,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 8,
+      "sha256": "1a63a34bbc75a7bbff0e4cc5c371fb0a17de998b9372c5e9cb590099a750459d",
+      "chars": 1424,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 4.006986618041992,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "replay": 9,
+      "sha256": "ef9caa092e4af7c5ddc155aa6a97d78ba1cbb6fad23121d8c84406050cd3927e",
+      "chars": 1420,
+      "surface_preview": "== FACTS ==\n\u2022 Applicant: Jane Doe, DOB 1988-06-15, primary residence 421 Elm St, Portland OR\n\u2022 W-2 2025: $142,500 gross annual from Pacific Logistics Inc.\n\u2022 W-2 2024: $68,200 gross (5 months, Jan-Jun ",
+      "wall_s": 4.158662557601929,
+      "cost_usd": 0.003903
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 0,
+      "sha256": "d894312f0f4ff376cb1191ae4636c95e633c05132b9e35888919e20278981fd0",
+      "chars": 1591,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 9.766433000564575,
+      "cost_usd": 0.012856
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 1,
+      "sha256": "ca2decfe91c345f46d982842da2df89cdf359fb1da4a8a681c5e8737f631cf05",
+      "chars": 1534,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 10.49341344833374,
+      "cost_usd": 0.012874
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 2,
+      "sha256": "d128a8f25660e25ca48d42669e2449bcff12d5e139cf56c2c45302a78bb1c85f",
+      "chars": 1593,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 12.103733777999878,
+      "cost_usd": 0.012872999999999999
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 3,
+      "sha256": "d128a8f25660e25ca48d42669e2449bcff12d5e139cf56c2c45302a78bb1c85f",
+      "chars": 1593,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 10.750921726226807,
+      "cost_usd": 0.012872999999999999
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 4,
+      "sha256": "6b697a3902f6d0d40b21fafa3b69e35372a18f4e81f095a1268dd78167972495",
+      "chars": 1598,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 9.679581880569458,
+      "cost_usd": 0.012872999999999999
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 5,
+      "sha256": "d894312f0f4ff376cb1191ae4636c95e633c05132b9e35888919e20278981fd0",
+      "chars": 1591,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 10.12416696548462,
+      "cost_usd": 0.012856
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 6,
+      "sha256": "208cfedb45f74ee3150be1a1165773f445f940fc7a996bd80dda45813e52936c",
+      "chars": 1578,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 10.31193494796753,
+      "cost_usd": 0.012851000000000001
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 7,
+      "sha256": "d894312f0f4ff376cb1191ae4636c95e633c05132b9e35888919e20278981fd0",
+      "chars": 1591,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 11.43164873123169,
+      "cost_usd": 0.012856
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 8,
+      "sha256": "d128a8f25660e25ca48d42669e2449bcff12d5e139cf56c2c45302a78bb1c85f",
+      "chars": 1593,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 11.26629900932312,
+      "cost_usd": 0.012867
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 9,
+      "sha256": "d894312f0f4ff376cb1191ae4636c95e633c05132b9e35888919e20278981fd0",
+      "chars": 1591,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nPolicy HO-3 #POL-884219, insured: Maria Chen, property: 1142 Birch Ln, Austin TX. Effective 2025-04-01 to 2026-04-01.\nCoverage A (dwelling): $420,000. Coverage B (other st",
+      "wall_s": 13.003981590270996,
+      "cost_usd": 0.012856
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 0,
+      "sha256": "ffd5965b99c720d9deae2d422a3f7efda708adb3c5ebbd75f5a66a3bc58c56cd",
+      "chars": 1634,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 17.124547958374023,
+      "cost_usd": 0.019765
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 1,
+      "sha256": "2af61dd8159ba1b6bdefc9b3e73b9f9138d7c7e89ca3f77adb9480e4088227d3",
+      "chars": 1513,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 16.85472059249878,
+      "cost_usd": 0.019923999999999997
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 2,
+      "sha256": "86bac9f84f801a5151b86feb396a6c97fe29913bcca7a160d97f2365161a2ec4",
+      "chars": 1611,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 16.020148277282715,
+      "cost_usd": 0.019845
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 3,
+      "sha256": "5dea7edf3acb908edc97906a6672afc12e623fa083943b7c518993f221275613",
+      "chars": 1466,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 15.971042394638062,
+      "cost_usd": 0.019864
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 4,
+      "sha256": "d0d50146165f6d8489317547d194c941a262441a6a8aaed54091e12ca716bf29",
+      "chars": 1637,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 12.897288799285889,
+      "cost_usd": 0.016371
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 5,
+      "sha256": "e74c0ca73c1166a5eec5e811e7bf8e483b67e88ebf8a3d418358415923261235",
+      "chars": 1699,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 16.238794088363647,
+      "cost_usd": 0.019809999999999998
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 6,
+      "sha256": "f5da356a2cd7a569bc93da15454860bdf83b3e2849c0c7844cd97685ad1f2220",
+      "chars": 1602,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 17.12063980102539,
+      "cost_usd": 0.019945
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 7,
+      "sha256": "86bac9f84f801a5151b86feb396a6c97fe29913bcca7a160d97f2365161a2ec4",
+      "chars": 1611,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 16.416074991226196,
+      "cost_usd": 0.019845
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 8,
+      "sha256": "63d6801af7ce95ab6dc5e1f567507dc6ca73906cdd1b1cd449174814735da294",
+      "chars": 1656,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 tax year 2025: gross annual",
+      "wall_s": 16.614089488983154,
+      "cost_usd": 0.019765
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "replay": 9,
+      "sha256": "8e41a81992f20004c4a446445a1f7c950ba8bbbf037b4db3607ee0d3ee7a58f2",
+      "chars": 1427,
+      "surface_preview": "=== CONSOLIDATED SUMMARY ===\nApplication received 2026-03-02. Applicant: Jane Doe, DOB 1988-06-15, primary residence: 421 Elm St, Portland OR.\n\n**Income & Employment:**\nW-2 2025: $142,500 gross annual",
+      "wall_s": 17.469622135162354,
+      "cost_usd": 0.01986
+    }
+  ]
+}

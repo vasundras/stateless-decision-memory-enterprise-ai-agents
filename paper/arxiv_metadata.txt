@@ -1,0 +1,50 @@
+arXiv submission metadata for Paper 2
+
+Title:
+Stateless Decision Memory for Enterprise AI Agents
+
+Authors:
+Vasundra Srinivasan
+
+Primary category:
+cs.AI
+
+Cross-list categories:
+cs.SE, cs.DB
+
+Comments:
+16 pages, 4 figures, 4 tables. Companion paper to "Four-Axis Decision
+Alignment for Long-Horizon Enterprise AI Agents" (arXiv:TBD). Code and
+reproducibility artifacts at
+https://github.com/vasundras/stateless-decision-memory-enterprise-ai-agents.
+
+Abstract (1750 characters, under the 1920 limit):
+Enterprise deployment of long-horizon decision agents in regulated
+domains (underwriting, claims adjudication, clinical review, tax
+examination) is dominated by retrieval-augmented pipelines despite the
+research literature producing a decade of increasingly sophisticated
+stateful memory architectures. We argue this reflects a hidden
+requirement the research evaluation has not surfaced: regulated
+deployment is load-bearing on four systems properties (deterministic
+replay, auditable rationale, multi-tenant isolation, and statelessness
+for horizontal scale). Stateful memory architectures violate these
+properties by construction. We propose Deterministic Projection Memory
+(DPM), an architecture that treats agent memory as an append-only
+event log plus a single task-conditioned projection at decision time.
+On ten regulated decisioning cases at three memory budgets, DPM
+matches summarization-based memory at generous budgets and
+substantially outperforms it when memory budget binds: at a 20x
+compression ratio, DPM improves factual precision by +0.52 (Cohen's
+h=1.17, p=0.0014) and reasoning coherence by +0.53 (h=1.13, p=0.0034),
+paired permutation test, n=10. A determinism study of 10 replays per
+case at temperature zero confirms that both conditions inherit
+residual API-level nondeterminism, but that the architectural
+asymmetry is systemic: DPM exposes one nondeterministic projection
+call, summarization-based memory exposes N compounding calls across
+the trajectory. We conclude with TAMS, a practitioner heuristic for
+architecture selection, and a failure analysis of stateful memory
+under enterprise operating conditions. The contribution is the
+argument that statelessness is the load-bearing property explaining
+enterprise's preference for weaker but replayable retrieval pipelines,
+and that DPM demonstrates this property is attainable without the
+decisioning penalty retrieval pays.

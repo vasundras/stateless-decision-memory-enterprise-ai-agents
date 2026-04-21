@@ -1,0 +1,81 @@
+{
+  "summary": [
+    {
+      "case_id": "claim_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "n_replays": 10,
+      "unique_hashes": 6,
+      "unique_hash_fraction": 0.6,
+      "mean_normalized_edit_distance_preview": 0.08400000000000002,
+      "max_normalized_edit_distance_preview": 0.165,
+      "chars_mean": 1656.6
+    },
+    {
+      "case_id": "claim_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "n_replays": 10,
+      "unique_hashes": 5,
+      "unique_hash_fraction": 0.5,
+      "mean_normalized_edit_distance_preview": 0.0,
+      "max_normalized_edit_distance_preview": 0.0,
+      "chars_mean": 1585.3
+    },
+    {
+      "case_id": "claim_C01",
+      "condition": "DPM",
+      "case_set": "large",
+      "n_replays": 10,
+      "unique_hashes": 10,
+      "unique_hash_fraction": 1.0,
+      "mean_normalized_edit_distance_preview": 0.0,
+      "max_normalized_edit_distance_preview": 0.0,
+      "chars_mean": 4256.9
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "DPM",
+      "case_set": "small",
+      "n_replays": 10,
+      "unique_hashes": 6,
+      "unique_hash_fraction": 0.6,
+      "mean_normalized_edit_distance_preview": 0.03599999999999999,
+      "max_normalized_edit_distance_preview": 0.18,
+      "chars_mean": 1414.0
+    },
+    {
+      "case_id": "loan_001",
+      "condition": "Summ-only",
+      "case_set": "small",
+      "n_replays": 10,
+      "unique_hashes": 9,
+      "unique_hash_fraction": 0.9,
+      "mean_normalized_edit_distance_preview": 0.013,
+      "max_normalized_edit_distance_preview": 0.065,
+      "chars_mean": 1585.6
+    },
+    {
+      "case_id": "loan_L01",
+      "condition": "DPM",
+      "case_set": "large",
+      "n_replays": 10,
+      "unique_hashes": 10,
+      "unique_hash_fraction": 1.0,
+      "mean_normalized_edit_distance_preview": 0.0,
+      "max_normalized_edit_distance_preview": 0.0,
+      "chars_mean": 5867.2
+    },
+    {
+      "case_id": "loan_L04",
+      "condition": "DPM",
+      "case_set": "large",
+      "n_replays": 10,
+      "unique_hashes": 10,
+      "unique_hash_fraction": 1.0,
+      "mean_normalized_edit_distance_preview": 0.0,
+      "max_normalized_edit_distance_preview": 0.0,
+      "chars_mean": 6019.0
+    }
+  ]
+}
